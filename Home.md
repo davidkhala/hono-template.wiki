@@ -4,7 +4,7 @@ This template project is created by steps specified in https://hono.dev/docs/get
 
 ## Steps
 ```
-npm create hono@latest . -- --template nodejs --install --pm npm # options specified in https://www.npmjs.com/package/create-hono
-
-
+npm create hono@latest . -- --template nodejs --install --pm npm 
 ```
+
+> options specified in https://www.npmjs.com/package/create-hono
